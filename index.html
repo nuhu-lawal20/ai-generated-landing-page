@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Protect your neighborhood with CommSafe. Connect with neighbors, organize watch circles, and receive real-time security alerts.">
+  <title>CommSafe | Neighborhood Safety & Real-Time Security Alerts</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#hero" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L3 6V12C3 17.5 7.5 21.5 12 22C16.5 21.5 21 17.5 21 12V6L12 2Z" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 11.5L11 13.5L15 9.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+        <span>CommSafe</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#cta" class="btn btn-secondary">Join Watch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-container">
+        <div class="badge">Protecting Local Neighborhoods</div>
+        <h1 class="hero-title">Protect your neighborhood,<br><span class="gradient-text">together.</span></h1>
+        <p class="hero-subtitle">
+          The modern community safety platform connecting neighbors, local watch circles, and real-time safety alerts.
+          Keep your family and street secure.
+        </p>
+
+        <form class="signup-form"
+          onsubmit="event.preventDefault(); alert('Thanks for joining CommSafe! We will email you watch circle setup instructions.');">
+          <input type="email" placeholder="Enter your email address" required aria-label="Email Address">
+          <button type="submit" class="btn btn-primary">Get Started</button>
+        </form>
+
+        <div class="hero-trust">
+          <span>Trusted by local watch circles in</span>
+          <div class="trust-logos">
+            <span class="trust-logo">KADUNA</span>
+            <span class="trust-logo">ABUJA</span>
+            <span class="trust-logo">KANO</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="features-container">
+        <div class="section-header">
+          <span class="section-tagline">Safety First</span>
+          <h2 class="section-title">Built for community coordination</h2>
+          <p class="section-subtitle">
+            Everything your neighborhood needs to stay alert, track local safety events, and coordinate security
+            measures.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1: Instant Broadcast Alerts -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M12 9V14M12 17.01H12.01M5.07 19H18.93C20.47 19 21.43 17.33 20.66 16L13.73 4C12.96 2.67 11.04 2.67 10.27 4L3.34 16C2.57 17.33 3.53 19 5.07 19Z"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Instant Broadcast Alerts</h3>
+            <p>Send security and hazard alerts to your immediate neighbors in seconds. Get notified instantly of
+              suspicious activity nearby.</p>
+          </div>
+
+          <!-- Card 2: Live Incident Map -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 20L3 17V4L9 7M9 20L15 17M9 20V7M15 17L21 20V7L15 4M15 17V4M9 7L15 4" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="12" cy="10" r="2" fill="currentColor" />
+              </svg>
+            </div>
+            <h3>Live Incident Map</h3>
+            <p>View and pin safety events, hazards, or lost pets on a collaborative, live-updating map monitored by your
+              local watch circle.</p>
+          </div>
+
+          <!-- Card 3: Watch Group Planner -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21M23 21V19C22.9993 18.1137 22.6944 17.2578 22.1351 16.577C21.5757 15.8961 20.7969 15.4319 19.92 15.26M16 3.13C16.8804 3.29888 17.6619 3.76618 18.2207 4.45038C18.7795 5.13458 19.0833 5.99368 19.0833 6.88C19.0833 7.76632 18.7795 8.62542 18.2207 9.30962C17.6619 9.99382 16.8804 10.4611 16 10.63M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Watch Group Planner</h3>
+            <p>Coordinate street patrol schedules, safety walks, and neighborhood meetings in a shared calendar built to
+              maximize local presence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta" id="cta">
+      <div class="cta-container">
+        <h2>Make your community safer today</h2>
+        <p>Take proactive steps to protect your street. Create a free local circle and invite your neighbors to join the
+          watch.</p>
+
+        <form class="signup-form"
+          onsubmit="event.preventDefault(); alert('Thanks for joining CommSafe! We will email you watch circle setup instructions.');">
+          <input type="email" placeholder="Enter your email address" required aria-label="Email Address">
+          <button type="submit" class="btn btn-primary">Start Watch Circle</button>
+        </form>
+
+        <div class="cta-note">Setting up a neighborhood watch circle is completely free.</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L3 6V12C3 17.5 7.5 21.5 12 22C16.5 21.5 21 17.5 21 12V6L12 2Z" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M9 11.5L11 13.5L15 9.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <span>CommSafe</span>
+        </a>
+        <p class="brand-description">Reimagining community security and coordination for modern neighborhoods.</p>
+      </div>
+
+      <div class="footer-nav-groups">
+        <div class="footer-nav-group">
+          <h4>Alerts</h4>
+          <a href="#features">Alert Status</a>
+          <a href="#">Report Incident</a>
+          <a href="#">Safety Guides</a>
+        </div>
+        <div class="footer-nav-group">
+          <h4>Neighborhood</h4>
+          <a href="#">Create Circle</a>
+          <a href="#">Find Watch Circle</a>
+          <a href="#">Local Groups</a>
+        </div>
+        <div class="footer-nav-group">
+          <h4>Resources</h4>
+          <a href="#">FAQ</a>
+          <a href="#">Emergency Contacts</a>
+          <a href="#">Privacy & Safety</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p>&copy; 2026 CommSafe Inc. All rights reserved.</p>
+        <p>Protecting communities, one block at a time.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
